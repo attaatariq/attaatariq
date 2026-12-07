@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Atta Ullah Tariq — Senior Full Stack Software Engineer" width="100%" />
+  <img src="attaa-banner.png" alt="Atta Ullah Tariq — Senior Full Stack Software Engineer" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Atta Ullah Tariq 👋</h1>
